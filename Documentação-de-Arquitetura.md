@@ -1,5 +1,3 @@
-# Documentação de Arquitetura
-
 ### Funcionamento do Projeto
 
 * O projeto tem por objetivo reproduzir música em 8 bits por meio de um Aplicativo para Android;
