@@ -1,5 +1,3 @@
-# Documentação de Funcionalidades
-
 #### Quem?
 * Estamos desenvolvendo este aplicativos para aqueles que são adeptos a Cultura Pop.
 
